@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/style.css" />
+  <title>Kigali Eats Dashboard</title>
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-800">
+  <main class="mx-auto max-w-5xl space-y-8 p-4 sm:p-8">
+    <h1 class="text-3xl font-bold">Kigali Eats Dashboard</h1>
+
+    <section id="stats" aria-label="Key statistics" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    </section>
+
+    <section class="rounded-xl bg-white p-6 shadow">
+      <h2 class="mb-4 text-xl font-semibold">Revenue by district (delivered)</h2>
+      <div id="chart" class="space-y-3"></div>
+    </section>
+
+    <section class="rounded-xl bg-white p-6 shadow">
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h2 class="text-xl font-semibold">Orders</h2>
+        <div id="filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter orders by status"></div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b text-slate-500">
+            <tr>
+              <th class="py-2">ID</th>
+              <th>Customer</th>
+              <th>District</th>
+              <th>Total (RWF)</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
